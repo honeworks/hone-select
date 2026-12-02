@@ -25,12 +25,6 @@ stages, picks a winner by policy, and records every decision so you can explain 
 pip install hone-select              # or: uv add hone-select
 ```
 
-Until the first release is on PyPI, install from GitHub:
-```bash
-pip install "git+https://github.com/honeworks/hone-select"
-pip install "hone-select[openai,cli] @ git+https://github.com/honeworks/hone-select"   # with extras
-```
-
 | Extra | Adds | Install |
 |---|---|---|
 | *(none)* | engine, plain-function and command scorers, SQLite records | `pip install hone-select` |

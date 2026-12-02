@@ -7,6 +7,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-02
+
 First release. Design: [0001 initial design](design/changes/0001-initial-design.md),
 [0002 pass the trace context to components](design/changes/0002-trace-to-components.md), and the
 changes found in the demo apps: [0003](design/changes/0003-name-a-position-biased-pairwise-judge.md),
@@ -140,3 +142,6 @@ changes found in the demo apps: [0003](design/changes/0003-name-a-position-biase
 - CLI `hone-select run | explain | show` (extra `cli`).
 - Docs (`docs/`), runnable examples (`examples/`), and a real-model test suite (`tests/gpu`).
 - Public fakes (`FakeDecisionClient`, `FakeTextClient`, `FakeEmbedder`, `MemorySink`) and contract checkers.
+
+[Unreleased]: https://github.com/honeworks/hone-select/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/honeworks/hone-select/releases/tag/v0.1.0
