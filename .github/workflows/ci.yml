@@ -2,6 +2,8 @@ name: CI
 on:
   push: { branches: [main] }
   pull_request:
+  workflow_dispatch:
+  workflow_call:   # the release workflow runs all of this before publishing
 permissions: { contents: read }
 jobs:
   test:
