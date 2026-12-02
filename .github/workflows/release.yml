@@ -44,7 +44,7 @@ jobs:
           case "$version" in *-*) prerelease=true ;; *) prerelease=false; scripts/changelog.sh notes "$version" >/dev/null ;; esac
           { echo "version=$version"; echo "publish=true"; echo "prerelease=$prerelease"; } >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7
-        with: { name: dist, path: dist/ }
+        with: { name: release-dist, path: dist/ }
   publish:
     needs: build
     if: needs.build.outputs.publish == 'true'
@@ -53,7 +53,7 @@ jobs:
     permissions: { id-token: write }      # PyPI trusted publishing; no API token stored
     steps:
       - uses: actions/download-artifact@v8
-        with: { name: dist, path: dist/ }
+        with: { name: release-dist, path: dist/ }
       - uses: pypa/gh-action-pypi-publish@release/v1
   github-release:
     needs: [build, publish]
@@ -62,7 +62,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
-        with: { name: dist, path: dist/ }
+        with: { name: release-dist, path: dist/ }
       - env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
