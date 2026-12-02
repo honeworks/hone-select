@@ -5,7 +5,7 @@ All notable changes to this project are documented here. The format follows
 [Semantic Versioning](https://semver.org/). Why the design changed is recorded in
 [design/changes/](design/changes/).
 
-## [0.1.0] - unreleased
+## [Unreleased]
 
 First release. Design: [0001 initial design](design/changes/0001-initial-design.md),
 [0002 pass the trace context to components](design/changes/0002-trace-to-components.md), and the
