@@ -90,11 +90,6 @@ max-complexity = 10
 "examples/**" = ["S101", "S311", "S603", "PT017", "PT018"]  # plain asserts of key facts, seeded sampling, own commands
 "tests/**" = ["S101", "S603", "PLR0915", "N802", "RUF043", "S311", "E501", "PLC0415"]
 
-[tool.uv.sources]
-# hone-models is not on PyPI yet: resolve it from GitHub for development (design/decisions.md D-001);
-# remove once published. Built wheels carry only `hone-models>=0.1`.
-hone-models = { git = "https://github.com/honeworks/hone-models", branch = "main" }
-
 [tool.pyright]
 include = ["src", "tests"]
 strict = ["src"]
